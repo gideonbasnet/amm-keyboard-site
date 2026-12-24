@@ -20,8 +20,18 @@ The app does not send anything off your phone, has no ads and no analytics. Word
 ## Which phones are supported?
 Android 10 or newer. The offline speech models make the download large, about 205 MB.
 
+## Is AMM Nepali Keyboard free?
+Yes. It is free, with no ads and no in-app purchases.
+
 ## Does it have Hindi typing?
 Hindi is available for voice typing. Typing suggestions are for Nepali and English.
 
-- About: https://gideonbasnet.github.io/amm-keyboard-site/
-- Privacy: https://gideonbasnet.github.io/amm-keyboard-site/privacy.html
+## Pages
+- https://gideonbasnet.github.io/amm-keyboard-site/
+- https://gideonbasnet.github.io/amm-keyboard-site/ne.html
+- https://gideonbasnet.github.io/amm-keyboard-site/privacy.html
+- https://gideonbasnet.github.io/amm-keyboard-site/terms.html
+- https://gideonbasnet.github.io/amm-keyboard-site/data-deletion.html
+- https://gideonbasnet.github.io/amm-keyboard-site/disclaimer.html
+- https://gideonbasnet.github.io/amm-keyboard-site/licenses.html
+- https://gideonbasnet.github.io/amm-keyboard-site/support.html
