@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gideonbasnet.github.io/amm-keyboard-site/sitemap.xml

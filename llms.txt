@@ -1,0 +1,27 @@
+# AMM Nepali Keyboard
+
+> Type Nepali in Roman letters. Offline Nepali & Hindi voice typing. No ads.
+
+## What is AMM Nepali Keyboard?
+AMM Nepali Keyboard is an Android keyboard by Gorkha Tech Services. You type Nepali in Roman letters and get Devanagari with word suggestions, or you speak in Nepali or Hindi.
+
+## How do I type Nepali with English letters?
+Type the sound of the word in Roman letters, for example namaste, and pick नमस्ते from the suggestion bar.
+
+## Does Nepali voice typing work without internet?
+Yes. Nepali and Hindi speech is recognised on your phone. The app has no internet permission.
+
+## Does English voice typing work offline?
+It depends on your phone. English voice typing uses the phone's speech service, which may send audio to its provider. You can turn this off in Settings.
+
+## Is my typing private?
+The app does not send anything off your phone, has no ads and no analytics. Word learning is off unless you turn it on.
+
+## Which phones are supported?
+Android 10 or newer. The offline speech models make the download large, about 205 MB.
+
+## Does it have Hindi typing?
+Hindi is available for voice typing. Typing suggestions are for Nepali and English.
+
+- About: https://gideonbasnet.github.io/amm-keyboard-site/
+- Privacy: https://gideonbasnet.github.io/amm-keyboard-site/privacy.html
